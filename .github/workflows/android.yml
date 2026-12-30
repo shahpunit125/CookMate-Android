@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
   push:
     paths:
-      - 'CookMate-Feature-Update.zip'
+      - 'CookMate-Feature-Update-fixed.zip'
       - '.github/workflows/android.yml'
 
 permissions:
@@ -32,7 +32,7 @@ jobs:
         run: sdkmanager 'platforms;android-35' 'build-tools;35.0.0'
         
       - name: Extract CookMate source
-        run: unzip -q CookMate-Feature-Update.zip -d source
+        run: unzip -q CookMate-Feature-Update-fixed.zip -d source
 
       - name: Set up Gradle
         uses: gradle/actions/setup-gradle@v4
