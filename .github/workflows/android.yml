@@ -43,7 +43,7 @@ jobs:
         working-directory: source/CookMate
         run: gradle --no-daemon assembleDebug
 
-            - name: Package extracted source for review
+      - name: Package extracted source for review
         run: zip -qr CookMate-source-review.zip source/CookMate
 
       - name: Upload source for review
